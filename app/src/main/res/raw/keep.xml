@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The reminder sound is looked up by name (android.resource://…/raw/reminder_chime) by the
+     notification channel, not through R, so resource shrinking must keep it. -->
+<resources xmlns:tools="http://schemas.android.com/tools"
+    tools:keep="@raw/reminder_chime" />
