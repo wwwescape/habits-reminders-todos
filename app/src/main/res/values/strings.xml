@@ -1,0 +1,622 @@
+<resources>
+    <string name="app_name">Habits, Reminders &amp; Todos</string>
+
+    <!-- Navigation -->
+    <string name="title_today">Today</string>
+    <string name="title_habits">Habits</string>
+    <string name="title_lists">Lists</string>
+    <string name="title_upcoming">Upcoming</string>
+    <string name="title_settings">Settings</string>
+    <string name="action_back">Back</string>
+    <string name="action_ok">OK</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_allow">Allow</string>
+
+    <!-- Placeholder tabs (phase 0) -->
+    <string name="empty_today_title">Nothing for today yet</string>
+    <string name="empty_today_body">Your tasks, reminders and habits for the day will show up here.</string>
+    <string name="empty_habits_title">No habits yet</string>
+    <string name="empty_habits_body">Habits you\'re building, with their streaks and progress, will live here.</string>
+    <string name="empty_lists_title">No lists yet</string>
+    <string name="empty_lists_body">Lists of todos, such as Personal, Work or Home, will live here.</string>
+    <string name="empty_upcoming_title">Nothing coming up</string>
+    <string name="empty_upcoming_body">Tasks and reminders for the days ahead will show up here.</string>
+
+    <!-- Reminders -->
+    <string name="notification_channel_reminders">Reminders</string>
+    <string name="notification_channel_reminders_description">Rings when a task or habit is due, until you deal with it</string>
+    <string name="permission_notifications_title">Allow reminders</string>
+    <string name="permission_notifications_body">Reminders are notifications that ring when a task or habit is due. Without this permission, nothing can remind you.</string>
+    <string name="permission_exact_title">Ring on time</string>
+    <string name="permission_exact_body">Allow \"Alarms &amp; reminders\" so reminders ring on the minute, even when the phone is idle. Without it, they can be several minutes late.</string>
+    <string name="permission_full_screen_title">Show reminders full screen</string>
+    <string name="permission_full_screen_body">Lets a due reminder fill the screen, even when the phone is locked, so it\'s hard to miss.</string>
+
+    <!-- Settings -->
+    <string name="section_reminders">Reminders</string>
+    <string name="setting_snooze">Snooze length</string>
+    <plurals name="minutes">
+        <item quantity="one">%1$d minute</item>
+        <item quantity="other">%1$d minutes</item>
+    </plurals>
+    <string name="setting_follow_up">Remind again if unanswered</string>
+    <plurals name="follow_up_every">
+        <item quantity="one">Every %1$d minute until answered</item>
+        <item quantity="other">Every %1$d minutes until answered</item>
+    </plurals>
+    <string name="follow_up_off">Off</string>
+    <string name="setting_full_screen">Full-screen reminders</string>
+    <string name="setting_full_screen_subtitle">Show a due reminder over the lock screen, like an alarm</string>
+    <string name="setting_sound">Sound and vibration</string>
+    <string name="setting_sound_subtitle">A short chime, on repeat until you answer. Change it in Android\'s settings.</string>
+    <string name="sound_credit">Reminder sound from %1$s</string>
+    <string name="section_access">Access</string>
+    <string name="setting_access_notifications">Notifications</string>
+    <string name="setting_access_exact">Alarms and reminders</string>
+    <string name="setting_access_full_screen">Full-screen notifications</string>
+    <string name="access_granted">Allowed</string>
+    <string name="access_required">Not allowed — reminders may be missed</string>
+
+    <string name="section_appearance">Appearance</string>
+    <string name="setting_dynamic_color">Dynamic Color (Material You)</string>
+    <string name="setting_dynamic_color_subtitle">Sync with wallpaper colors</string>
+    <string name="setting_color_theme">Color Theme</string>
+    <string name="setting_theme">Theme</string>
+    <string name="setting_week_start">Week starts on</string>
+    <string name="theme_mode_light">Light</string>
+    <string name="theme_mode_dark">Dark</string>
+    <string name="theme_mode_system">System Default</string>
+    <string name="color_theme_default">App Default</string>
+    <string name="color_theme_ocean">Ocean</string>
+    <string name="color_theme_forest">Forest</string>
+    <string name="color_theme_sunset">Sunset</string>
+    <string name="color_theme_grape">Grape</string>
+    <string name="color_theme_rose">Rose</string>
+    <string name="color_theme_slate">Slate</string>
+    <string name="color_theme_gold">Gold</string>
+    <string name="color_theme_teal">Teal</string>
+    <string name="color_theme_plum">Plum</string>
+    <string name="color_theme_moss">Moss</string>
+    <string name="color_theme_coral">Coral</string>
+    <string name="color_theme_indigo">Indigo</string>
+    <string name="color_theme_mustard">Mustard</string>
+    <string name="color_theme_crimson">Crimson</string>
+    <string name="color_theme_mint">Mint</string>
+    <string name="color_theme_periwinkle">Periwinkle</string>
+    <string name="setting_theme_contrast">Contrast</string>
+    <string name="contrast_standard">Standard</string>
+    <string name="contrast_medium">Medium</string>
+    <string name="contrast_high">High</string>
+    <string name="setting_pure_dark">Pure Black</string>
+    <string name="setting_pure_dark_subtitle">True black background in dark theme</string>
+    <string name="setting_absolute_dark">Absolute Black</string>
+    <string name="setting_absolute_dark_subtitle">Flatten every surface to black in dark theme</string>
+
+    <!-- About -->
+    <string name="section_about">About</string>
+    <string name="about_version">Version %1$s</string>
+    <string name="privacy_statement_body">Habits, Reminders &amp; Todos works entirely on your device. Your tasks, habits, history and places stay on this phone (and in your own Android backup, if it\'s on). There\'s no account, no analytics and no internet access.</string>
+    <string name="section_privacy_policy">Privacy Policy</string>
+    <string name="section_open_source_licenses">Open-source licenses</string>
+    <string name="settings_row_licenses_subtitle">Third-party software notices</string>
+    <string name="section_licenses_intro_title">Compliance &amp; Credits</string>
+    <string name="section_licenses_intro_body">Habits, Reminders &amp; Todos is built using world-class open-source software. Below is a list of the libraries that make this app possible.</string>
+    <string name="license_badge_apache">Apache 2.0</string>
+    <string name="license_badge_android_sdk">Android SDK License</string>
+    <string name="library_version_license_format">%1$s • %2$s</string>
+    <string name="licenses_footer_format">%1$s © %2$d. All trademarks are the property of their respective owners.</string>
+    <string name="lib_desc_compose">UI toolkit for native Android</string>
+    <string name="lib_desc_core_ktx">Kotlin extensions for Android core APIs</string>
+
+    <!-- Phase 1: lists and tasks -->
+    <string name="list_inbox">Inbox</string>
+    <string name="title_new_task">New task</string>
+    <string name="title_edit_task">Edit task</string>
+    <string name="title_new_list">New list</string>
+    <string name="title_edit_list">Edit list</string>
+    <string name="today">Today</string>
+    <string name="tomorrow">Tomorrow</string>
+    <string name="yesterday">Yesterday</string>
+    <string name="action_save">Save</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_new_task">New task</string>
+    <string name="action_new_list">New list</string>
+    <string name="action_delete_list">Delete list</string>
+    <string name="action_delete_task">Delete task</string>
+    <string name="action_pick_date">Pick a date</string>
+    <string name="action_add_time">Add a time</string>
+    <string name="action_any_time">Any time</string>
+    <string name="action_choose_file">Choose file</string>
+
+    <string name="priority_none">None</string>
+    <string name="priority_low">Low</string>
+    <string name="priority_medium">Medium</string>
+    <string name="priority_high">High</string>
+    <string name="subtask_progress">%1$d/%2$d</string>
+    <string name="cd_repeats">Repeats</string>
+    <string name="cd_has_reminders">Has reminders</string>
+
+    <string name="section_needs_answer">Needs an answer</string>
+    <string name="section_overdue">Overdue</string>
+    <string name="section_today">Today</string>
+    <string name="show_done_today">Show done today (%1$d)</string>
+    <string name="hide_done_today">Hide done today (%1$d)</string>
+
+    <plurals name="open_count">
+        <item quantity="one">%1$d open</item>
+        <item quantity="other">%1$d open</item>
+    </plurals>
+    <plurals name="overdue_count">
+        <item quantity="one">%1$d overdue</item>
+        <item quantity="other">%1$d overdue</item>
+    </plurals>
+    <string name="field_list_name">Name</string>
+    <string name="field_default_nag">Reminders in this list</string>
+    <string name="list_reminders_ring">Reminders: %1$s</string>
+    <string name="empty_list_title">Nothing to do here</string>
+    <string name="empty_list_body">Add a task to this list with New task.</string>
+    <string name="show_closed">Show finished (%1$d)</string>
+    <string name="hide_closed">Hide finished (%1$d)</string>
+    <string name="delete_list_title">Delete “%1$s”?</string>
+    <plurals name="delete_list_body">
+        <item quantity="one">Its %1$d task goes with it. This can’t be undone.</item>
+        <item quantity="other">Its %1$d tasks go with it. This can’t be undone.</item>
+    </plurals>
+
+    <!-- Task editor -->
+    <string name="field_title">What needs doing?</string>
+    <string name="field_notes">Notes</string>
+    <string name="field_nag">How hard to remind</string>
+    <string name="field_new_step">Add a step</string>
+    <string name="section_when">When</string>
+    <string name="section_list_priority">List and priority</string>
+    <string name="section_checklist">Checklist</string>
+    <string name="hint_no_date">No date: the task stays in its list without reminders.</string>
+    <string name="hint_reminders">Each chosen time rings until you answer it.</string>
+    <string name="hint_reminder_any_time">No time set, so reminders count from %1$s.</string>
+    <string name="cd_add_step">Add step</string>
+    <string name="cd_remove_step">Remove step</string>
+    <string name="delete_task_title">Delete task?</string>
+    <string name="delete_task_body">“%1$s” and its history will be deleted. This can’t be undone.</string>
+
+    <string name="reminder_at_due">At the due time</string>
+    <plurals name="reminder_minutes_before">
+        <item quantity="one">%1$d minute before</item>
+        <item quantity="other">%1$d minutes before</item>
+    </plurals>
+    <plurals name="reminder_hours_before">
+        <item quantity="one">%1$d hour before</item>
+        <item quantity="other">%1$d hours before</item>
+    </plurals>
+    <plurals name="reminder_days_before">
+        <item quantity="one">%1$d day before</item>
+        <item quantity="other">%1$d days before</item>
+    </plurals>
+
+    <!-- Repeat -->
+    <string name="field_repeat">Repeat</string>
+    <string name="repeat_none">Doesn’t repeat</string>
+    <string name="repeat_kind_daily">Daily</string>
+    <string name="repeat_kind_weekly">Weekly</string>
+    <string name="repeat_kind_monthly_day">Monthly, same day</string>
+    <string name="repeat_kind_monthly_weekday">Monthly, same weekday</string>
+    <string name="repeat_kind_yearly">Yearly</string>
+    <string name="repeat_kind_after_done">After I finish it</string>
+    <string name="repeat_interval">Every</string>
+    <string name="repeat_use_last_day">On the last day of the month</string>
+    <string name="repeat_use_last_weekday">On the last %1$s of the month</string>
+    <plurals name="repeat_every_days">
+        <item quantity="one">Every day</item>
+        <item quantity="other">Every %1$d days</item>
+    </plurals>
+    <plurals name="repeat_every_weeks">
+        <item quantity="one">Every week</item>
+        <item quantity="other">Every %1$d weeks</item>
+    </plurals>
+    <plurals name="repeat_every_months">
+        <item quantity="one">Every month</item>
+        <item quantity="other">Every %1$d months</item>
+    </plurals>
+    <plurals name="repeat_every_years">
+        <item quantity="one">Every year</item>
+        <item quantity="other">Every %1$d years</item>
+    </plurals>
+    <plurals name="repeat_after_done">
+        <item quantity="one">%1$d day after done</item>
+        <item quantity="other">%1$d days after done</item>
+    </plurals>
+    <string name="repeat_on_days">%1$s on %2$s</string>
+    <string name="repeat_last_day">the last day</string>
+    <string name="repeat_day_n">day %1$d</string>
+    <string name="repeat_nth_weekday">the %1$s %2$s</string>
+    <string-array name="ordinals">
+        <item>first</item>
+        <item>second</item>
+        <item>third</item>
+        <item>fourth</item>
+        <item>last</item>
+    </string-array>
+
+    <!-- Nag levels -->
+    <string name="nag_gentle">Gentle</string>
+    <string name="nag_gentle_description">One notification, no follow-ups</string>
+    <string name="nag_persistent">Persistent</string>
+    <string name="nag_persistent_description">Notification that comes back until answered</string>
+    <string name="nag_alarm">Alarm</string>
+    <string name="nag_alarm_description">Full screen and sound until answered</string>
+    <string name="nag_list_default">List default</string>
+    <string name="nag_list_default_description">Uses the list’s setting</string>
+
+    <!-- Ringing -->
+    <string name="notification_channel_nudges">Nudges</string>
+    <string name="notification_channel_nudges_description">Gentle and persistent reminders</string>
+    <string name="notification_title_many">%1$d reminders</string>
+    <string name="alarm_title_one">Time to do this</string>
+    <plurals name="alarm_title_many">
+        <item quantity="one">%1$d thing to do</item>
+        <item quantity="other">%1$d things to do</item>
+    </plurals>
+    <string name="ringing_advance_notice">Coming up</string>
+    <string name="action_done">Done</string>
+    <string name="action_snooze">Snooze</string>
+    <string name="action_got_it">Got it</string>
+    <string name="action_stop">Stop</string>
+    <string name="action_close">Close</string>
+    <string name="action_later">Later</string>
+    <string name="action_skip">Skip</string>
+    <string name="action_drop">Drop</string>
+    <string name="skip_confirm_title">Skip this time?</string>
+    <string name="skip_confirm_body">“%1$s” moves on to its next time.</string>
+    <string name="drop_confirm_title">Drop this task?</string>
+    <string name="drop_confirm_body">“%1$s” is closed without being done. You can reopen it from its list.</string>
+    <string name="reschedule_title">When instead?</string>
+    <string name="reschedule_pick">Pick a date and time</string>
+    <plurals name="reschedule_count">
+        <item quantity="one">Put off %1$d time already.</item>
+        <item quantity="other">Put off %1$d times already. Drop it, or break it into smaller steps?</item>
+    </plurals>
+    <string name="test_task_title">Test reminder</string>
+    <string name="test_task_body">This is how your reminders will ring.</string>
+
+    <!-- Settings -->
+    <string name="setting_default_nag">Default reminder style</string>
+    <string name="setting_default_time">Reminder time for all-day tasks</string>
+    <string name="setting_default_time_subtitle">%1$s</string>
+    <string name="section_quiet_hours">Quiet hours</string>
+    <string name="setting_quiet_hours">Quiet hours</string>
+    <string name="setting_quiet_hours_subtitle">Reminders wait until quiet hours end</string>
+    <string name="setting_quiet_start">Start</string>
+    <string name="setting_quiet_end">End</string>
+    <string name="setting_quiet_alarms">Alarms ring anyway</string>
+    <string name="setting_quiet_alarms_subtitle">Alarm-style reminders break through quiet hours</string>
+    <string name="section_test">Try it</string>
+    <string name="setting_test_now">Test reminder now</string>
+    <string name="setting_test_now_subtitle">Rings a sample reminder straight away, full screen if that is on</string>
+    <string name="setting_test_later">Test reminder in 10 seconds</string>
+    <string name="setting_test_later_subtitle">Lock the phone to see it over the lock screen</string>
+    <string name="section_backup">Backup</string>
+    <string name="setting_backup_export">Back up</string>
+    <string name="setting_backup_export_subtitle">Save lists, tasks and settings to a file</string>
+    <string name="setting_backup_restore">Restore</string>
+    <string name="setting_backup_restore_subtitle">Replace everything with a backup file</string>
+    <string name="restore_confirm_title">Restore from a backup?</string>
+    <string name="restore_confirm_body">Everything in the app is replaced by what’s in the backup. Reminders already past won’t ring.</string>
+    <string name="backup_working">Working…</string>
+    <string name="backup_exported">Backup saved.</string>
+    <string name="backup_restored">Backup restored.</string>
+    <string name="backup_failed">That didn’t work: %1$s</string>
+
+    <!-- Phase 2–5: habits, make-you-do-it, context and quick input, insights. -->
+    <string name="action_add">Add</string>
+    <string name="action_add_pause">Add a pause</string>
+    <string name="action_add_trigger">Add a trigger</string>
+    <string name="action_allow_all_the_time">Allow all the time</string>
+    <string name="action_allow_location">Allow location</string>
+    <string name="action_allow_nearby">Allow nearby devices</string>
+    <string name="action_archive">Archive</string>
+    <string name="action_unarchive">Unarchive</string>
+    <string name="action_attach_file">Attach a file</string>
+    <string name="action_check">Check</string>
+    <string name="action_clear">Clear</string>
+    <string name="action_delete_group">Delete group</string>
+    <string name="action_delete_habit">Delete habit</string>
+    <string name="action_delete_place">Delete place</string>
+    <string name="action_finish">Finish</string>
+    <string name="action_keep_at">Keep, at…</string>
+    <string name="action_manage_places">Manage places</string>
+    <string name="action_more">More</string>
+    <string name="action_move">Move</string>
+    <string name="action_new_group">New group</string>
+    <string name="action_new_habit">New habit</string>
+    <string name="action_new_place">New place</string>
+    <string name="action_plan_day">Plan the day</string>
+    <string name="action_review_day">Review the day</string>
+    <string name="action_plus_one">+1</string>
+    <string name="action_scan_code">Scan the code</string>
+    <string name="action_scan_tag">Scan the tag</string>
+    <string name="action_slipped">I slipped</string>
+    <string name="action_start">Start now</string>
+    <string name="action_start_minutes">Start now (%1$d min)</string>
+    <string name="action_still_clean">Still clean</string>
+    <string name="action_take_photo">Take the photo</string>
+    <string name="action_tomorrow">Tomorrow</string>
+    <string name="action_use_current_location">Use where I am now</string>
+    <string name="action_use_current_wifi">Use the current Wi-Fi</string>
+
+    <string name="camera_needed">The camera is needed to scan the code.</string>
+    <string name="cd_check_in">Check in %1$s</string>
+    <string name="cd_proof_photo">Proof photo</string>
+    <string name="cd_remove_attachment">Remove %1$s</string>
+    <string name="cd_remove_pause">Remove pause</string>
+    <string name="cd_remove_time">Remove time</string>
+    <string name="cd_remove_trigger">Remove trigger</string>
+    <string name="cd_weekly_chart">Tasks done per week, oldest first: %1$s</string>
+    <string name="cd_less">Less</string>
+    <string name="cd_more">More</string>
+
+    <string name="challenge_none">None</string>
+    <string name="challenge_checklist">Tick every step</string>
+    <string name="challenge_hold">Hold to confirm</string>
+    <string name="challenge_type">Type it</string>
+    <string name="challenge_math">Solve sums</string>
+    <string name="challenge_nfc">Scan NFC tag</string>
+    <string name="challenge_qr">Scan QR code</string>
+    <string name="challenge_photo">Take a photo</string>
+    <string name="challenge_default">Default</string>
+    <string name="challenge_default_hint">Uses the default from Settings for relentless reminders.</string>
+    <string name="challenge_chosen_hint">Done only counts once this is passed.</string>
+    <string name="challenge_needed">To mark it done: %1$s</string>
+    <string name="challenge_checklist_hint">Tick every step to finish.</string>
+    <string name="challenge_hold_hint">Hold the button until it fills.</string>
+    <string name="challenge_hold_button">Hold</string>
+    <string name="challenge_type_hint">Type the task\'s name exactly.</string>
+    <string name="challenge_math_hint">Sum %1$d of %2$d</string>
+    <string name="challenge_nfc_hint">Hold the phone to the tag.</string>
+    <string name="challenge_qr_hint">Point the camera at the code.</string>
+    <string name="challenge_photo_hint">Take a photo of it done. It\'s kept in the history.</string>
+    <string name="challenge_register_tag">Hold the phone to the tag you\'ll scan to mark this done.</string>
+    <string name="challenge_register_code">Point the camera at the code you\'ll scan to mark this done.</string>
+    <string name="challenge_tag_set">Tag registered</string>
+    <string name="challenge_code_set">Code registered</string>
+    <string name="challenge_wrong_tag">That\'s not the right tag.</string>
+    <string name="challenge_wrong_code">That\'s not the right code.</string>
+    <string name="nfc_missing">This phone has no NFC.</string>
+    <string name="nfc_off">NFC is off. Turn it on in the phone\'s settings.</string>
+
+    <string name="day_done">Done</string>
+    <string name="day_clean">Clean</string>
+    <string name="day_partial">Partly done</string>
+    <string name="day_skipped">Skipped</string>
+    <string name="day_slip">Slipped</string>
+    <string name="day_missed">Missed</string>
+    <string name="day_pending">To do</string>
+    <string name="day_paused">Paused</string>
+    <string name="day_not_due">Not due</string>
+
+    <string name="delete_habit_title">Delete habit?</string>
+    <string name="delete_habit_body">“%1$s” and its whole history will be deleted. Archiving keeps the history.</string>
+    <string name="empty_day_title">Nothing due</string>
+    <string name="empty_day_body">Nothing is planned for this day yet.</string>
+    <string name="empty_history_title">No history yet</string>
+    <string name="empty_history_body">What you finish, drop or push back shows up here.</string>
+    <string name="empty_places_title">No places yet</string>
+    <string name="empty_places_body">Add home, work or the gym to remind you when you get there or leave.</string>
+
+    <string name="event_done">Done</string>
+    <string name="event_dropped">Dropped</string>
+    <string name="event_snoozed">Snoozed</string>
+    <string name="event_rescheduled">Moved</string>
+    <string name="event_closed">Closed without an answer</string>
+    <string name="event_acknowledged">Seen</string>
+    <string name="event_reopened">Reopened</string>
+    <string name="event_checked_in">Checked in</string>
+    <string name="event_skipped">Skipped</string>
+    <string name="event_slipped">Slipped</string>
+    <string name="event_focus">Started</string>
+    <string name="event_triggered">Triggered</string>
+    <string name="event_planned">Day planned</string>
+    <string name="event_reviewed">Day reviewed</string>
+    <string name="event_proof">Proof photo</string>
+
+    <string name="field_amount">Amount</string>
+    <string name="field_challenge">To mark it done</string>
+    <string name="field_group_name">Group name</string>
+    <string name="field_habit_name">Habit</string>
+    <string name="field_latitude">Latitude</string>
+    <string name="field_longitude">Longitude</string>
+    <string name="field_place_name">Name</string>
+    <string name="field_stack_after">After another habit</string>
+    <string name="field_target">Target</string>
+    <string name="field_triggers">Also remind when</string>
+    <string name="field_unit">Unit</string>
+    <string name="field_wifi_name">Wi-Fi name</string>
+
+    <string name="focus_running">Working on %1$s</string>
+    <string name="focus_running_body">You\'ll be asked if it\'s done when the time is up.</string>
+
+    <string name="freq_daily">Every day</string>
+    <string name="freq_weekdays">Some days</string>
+    <string name="freq_per_week">Times a week</string>
+    <string name="freq_per_month">Times a month</string>
+    <string name="freq_every_n">Every few days</string>
+    <string name="freq_times_week">%1$d times a week</string>
+    <string name="freq_times_month">%1$d times a month</string>
+    <string name="freq_days_apart">Every %1$d days</string>
+
+    <string name="friction_five_minutes">Just 5 minutes now</string>
+    <string name="friction_break_down">Break it down</string>
+
+    <string name="habit_progress">%1$s of %2$s %3$s</string>
+    <string name="habit_starts">Starts %1$s</string>
+    <string name="habit_type_yes_no">Do it</string>
+    <string name="habit_type_measurable">Count it</string>
+    <string name="habit_type_avoid">Avoid it</string>
+    <string name="habit_type_yes_no_hint">Done or not, like “Meditate”.</string>
+    <string name="habit_type_measurable_hint">An amount towards a target, like “8 glasses of water”.</string>
+    <string name="habit_type_avoid_hint">Something to stop, like “No sugar”: each day is clean until you slip.</string>
+    <string name="habits_ungrouped">Other</string>
+    <string name="show_archived">Show archived (%1$d)</string>
+    <string name="hide_archived">Hide archived (%1$d)</string>
+
+    <string name="hint_habit_rates">Over the last 30 days.</string>
+    <string name="hint_habit_reminders">Reminders stop for the day once it\'s done.</string>
+    <string name="hint_pauses">Paused days (holiday, illness) don\'t count and don\'t break a streak.</string>
+    <string name="hint_skips">Skips within the allowance don\'t break a streak; more count as missed.</string>
+    <string name="hint_tap_day">Tap a day to fill it in or correct it.</string>
+    <string name="history_deleted_item">(deleted)</string>
+
+    <string name="nag_habit_default">Default</string>
+    <string name="nag_habit_default_description">The habit default from Settings</string>
+    <string name="nag_relentless">Relentless</string>
+    <string name="nag_relentless_description">Alarm that keeps coming back, limited snoozes and a challenge to finish</string>
+
+    <string name="notification_channel_relentless">Relentless reminders</string>
+    <string name="notification_channel_relentless_description">Reminders that won\'t go away until they\'re done.</string>
+    <string name="notification_channel_focus">Focus timer</string>
+    <string name="notification_channel_focus_description">The countdown after “Start now”.</string>
+
+    <string name="pause_range">%1$s – %2$s</string>
+    <string name="pauses_none">No pauses.</string>
+    <string name="place_detail">%1$s · %2$d m</string>
+    <string name="place_location_failed">Couldn\'t get the location. Check location is on and allowed.</string>
+    <string name="place_radius">Counts as there within %1$d m</string>
+    <string name="places_hint">Tasks and habits can remind you when you arrive at or leave one of these.</string>
+
+    <string name="plan_title">Plan the day</string>
+    <string name="plan_body">Decide what today holds.</string>
+    <string name="plan_intro">Give every task a time, move it, or drop it. Nothing stays vague.</string>
+    <string name="review_title">Review the day</string>
+    <string name="review_body">Close off today.</string>
+    <string name="review_intro">Finish, move or drop what\'s left, and check off today\'s habits.</string>
+    <string name="routine_habits_all_done">All of today\'s habits are done.</string>
+    <string name="routine_no_tasks">Nothing open for today.</string>
+
+    <string name="quick_add_title">Quick add</string>
+    <string name="quick_add_placeholder">Call mum tomorrow 6pm #family</string>
+    <string name="quick_add_added">Added “%1$s”</string>
+    <string name="tile_quick_add">Add task</string>
+    <string name="shortcut_add_short">Add task</string>
+    <string name="shortcut_add_long">Quick add a task</string>
+    <string name="shortcut_habits_long">Check in habits</string>
+
+    <string name="section_attachments">Attachments</string>
+    <string name="section_by_weekday">By weekday</string>
+    <string name="section_calendar">Calendar</string>
+    <string name="section_daily_routine">Daily routine</string>
+    <string name="section_done_per_week">Done per week</string>
+    <string name="section_group_color">Group and color</string>
+    <string name="section_habit_rates">Habits</string>
+    <string name="section_habit_type">Kind</string>
+    <string name="section_how_often">How often</string>
+    <string name="section_make_you_do_it">Make you do it</string>
+    <string name="section_more">More</string>
+    <string name="section_pauses">Pauses</string>
+    <string name="section_recent">Recent</string>
+    <string name="section_skips_stacking">Skips and stacking</string>
+    <string name="section_tasks_to_decide">Tasks</string>
+
+    <string name="setting_default_challenge">Default challenge</string>
+    <string name="setting_escalate">Escalate ignored reminders</string>
+    <string name="setting_escalate_subtitle">A persistent reminder becomes an alarm after 3 rings, and follow-ups come sooner each time.</string>
+    <string name="setting_focus">“Start now” timer</string>
+    <string name="setting_habit_nag">Habit reminders</string>
+    <string name="setting_history_subtitle">Everything done, dropped or pushed back</string>
+    <string name="setting_places_subtitle">For arrive and leave reminders</string>
+    <string name="setting_plan">Morning plan</string>
+    <string name="setting_plan_subtitle">A daily ring to decide what today holds</string>
+    <string name="setting_plan_time">Plan at</string>
+    <string name="setting_review">Evening review</string>
+    <string name="setting_review_subtitle">A daily ring to close off the day</string>
+    <string name="setting_review_time">Review at</string>
+    <string name="setting_snooze_budget">Snoozes for relentless reminders</string>
+    <string name="setting_stats_subtitle">How it\'s going</string>
+
+    <string name="skip_habit_confirm_body">Skip “%1$s” today?</string>
+    <string name="stack_none">None</string>
+    <string name="stat_best">Best streak</string>
+    <string name="stat_clean">Clean</string>
+    <string name="stat_done_weeks">Done in %1$d weeks</string>
+    <string name="stat_dropped">Dropped</string>
+    <string name="stat_pushed_back">Pushed back</string>
+    <string name="stat_rate_days">%1$d days</string>
+    <string name="stat_streak">Streak</string>
+    <string name="stat_total">Total</string>
+    <string name="streak_none">No streak yet</string>
+    <string name="this_week">This week</string>
+    <string name="today_short">Today</string>
+
+    <string name="title_add_trigger">Remind me when…</string>
+    <string name="title_edit_group">Edit group</string>
+    <string name="title_new_group">New group</string>
+    <string name="title_edit_habit">Edit habit</string>
+    <string name="title_new_habit">New habit</string>
+    <string name="title_edit_place">Edit place</string>
+    <string name="title_new_place">New place</string>
+    <string name="title_history">History</string>
+    <string name="title_places">Places</string>
+    <string name="title_stats">Stats</string>
+
+    <string name="trigger_arrive">Arriving at %1$s</string>
+    <string name="trigger_leave">Leaving %1$s</string>
+    <string name="trigger_bluetooth">%1$s connects</string>
+    <string name="trigger_wifi">Joining %1$s</string>
+    <string name="trigger_unlock">First unlock after %1$s</string>
+    <string name="trigger_kind_arrive">I arrive at a place</string>
+    <string name="trigger_kind_leave">I leave a place</string>
+    <string name="trigger_kind_bluetooth">A Bluetooth device connects</string>
+    <string name="trigger_kind_wifi">I join a Wi-Fi network</string>
+    <string name="trigger_kind_unlock">I unlock the phone</string>
+    <string name="trigger_location_needed">Place reminders need location “all the time”, so they work with the app closed.</string>
+    <string name="trigger_no_places">No places yet. Add one first.</string>
+    <string name="trigger_bluetooth_needed">Allow nearby devices to see paired Bluetooth devices.</string>
+    <string name="trigger_no_devices">No paired devices.</string>
+    <string name="trigger_wifi_needs_location">Android needs location permission to read the Wi-Fi name.</string>
+    <string name="trigger_unlock_hint">Rings the first time you unlock the phone after this time.</string>
+
+    <string name="widget_today_title">Today</string>
+    <string name="widget_today_description">Today\'s and overdue tasks, to tick off</string>
+    <string name="widget_today_empty">All clear for today.</string>
+    <string name="widget_habits_description">Today\'s habits, to check in with a tap</string>
+    <string name="widget_habits_empty">No habits due today.</string>
+
+    <plurals name="days_clean">
+        <item quantity="one">%1$d day clean</item>
+        <item quantity="other">%1$d days clean</item>
+    </plurals>
+    <plurals name="review_done_count">
+        <item quantity="one">%1$d task done today</item>
+        <item quantity="other">%1$d tasks done today</item>
+    </plurals>
+    <plurals name="setting_snooze_budget_subtitle">
+        <item quantity="one">%1$d snooze, each one shorter</item>
+        <item quantity="other">%1$d snoozes, each one shorter</item>
+    </plurals>
+    <plurals name="skips_per_month">
+        <item quantity="one">%1$d skip a month</item>
+        <item quantity="other">%1$d skips a month</item>
+    </plurals>
+    <plurals name="snoozes_left">
+        <item quantity="one">%1$d snooze left</item>
+        <item quantity="other">%1$d snoozes left</item>
+    </plurals>
+    <plurals name="stack_delay">
+        <item quantity="one">%1$d minute after</item>
+        <item quantity="other">%1$d minutes after</item>
+    </plurals>
+    <plurals name="streak_days">
+        <item quantity="one">%1$d day</item>
+        <item quantity="other">%1$d days</item>
+    </plurals>
+    <plurals name="streak_weeks">
+        <item quantity="one">%1$d week</item>
+        <item quantity="other">%1$d weeks</item>
+    </plurals>
+    <plurals name="streak_months">
+        <item quantity="one">%1$d month</item>
+        <item quantity="other">%1$d months</item>
+    </plurals>
+    <plurals name="streak_on_line">
+        <item quantity="one">%1$d-day streak on the line</item>
+        <item quantity="other">%1$d-day streak on the line</item>
+    </plurals>
+</resources>
